@@ -1,0 +1,17 @@
+<p><a routerLink="/home">Back</a></p>
+
+@if (film(); as f) {
+  <article class="detail">
+    <div class="poster">
+      <img [src]="f.posterUrl" [alt]="f.title" width="200" height="300" />
+    </div>
+    <div class="copy">
+      <h1>{{ f.title }}</h1>
+      <p>{{ f.year }} · {{ f.genre }} · rating {{ f.rating }}</p>
+      <p>Duration: {{ f.duration | duration }}</p>
+      <p>{{ f.description }}</p>
+    </div>
+  </article>
+} @else {
+  <p>No film with this id.</p>
+}

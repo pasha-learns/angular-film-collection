@@ -1,0 +1,10 @@
+@for (piece of trail(); track $index) {
+  @if ($index > 0) {
+    <span class="sep"> &gt; </span>
+  }
+  @if (piece.link) {
+    <a [routerLink]="piece.link">{{ piece.label }}</a>
+  } @else {
+    <span>{{ piece.label }}</span>
+  }
+}

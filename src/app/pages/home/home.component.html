@@ -1,0 +1,23 @@
+<section class="catalog">
+  <label class="search">
+    <span class="label">Search by title</span>
+    <input
+      type="search"
+      [value]="searchQuery()"
+      (input)="onSearchInput($event)"
+      appAutofocus
+    />
+  </label>
+
+  @if (filteredFilms().length === 0) {
+    <p>Nothing found</p>
+  } @else {
+    <ul class="list">
+      @for (film of filteredFilms(); track film.id) {
+        <li>
+          <app-film-card [film]="film" (favoriteToggled)="onFavoriteToggle($event)" />
+        </li>
+      }
+    </ul>
+  }
+</section>

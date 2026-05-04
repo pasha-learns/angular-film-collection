@@ -1,0 +1,35 @@
+:host {
+  display: block;
+  max-width: 52rem;
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+.bar {
+  border-bottom: 1px solid #000;
+  padding: 0.75rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+footer.bar {
+  border-bottom: none;
+  border-top: 1px solid #000;
+  margin-top: 2rem;
+}
+
+.title {
+  margin: 0;
+}
+
+.nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.content {
+  padding: 1rem 0;
+}

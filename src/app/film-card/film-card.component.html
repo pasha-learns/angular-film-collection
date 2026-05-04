@@ -1,0 +1,15 @@
+<div class="card">
+  <a class="main" [routerLink]="['/film', film().id]">
+    <div class="poster">
+      <img [src]="film().posterUrl" [alt]="film().title" width="192" height="288" />
+    </div>
+    <div class="meta">
+      <div class="title">{{ film().title }}</div>
+      <div>{{ film().year }} · {{ film().genre }}</div>
+      <div>Rating: {{ film().rating }}</div>
+    </div>
+  </a>
+  <button type="button" (click)="onFavoriteClick($event)">
+    {{ film().isFavorite ? 'Remove from favorites' : 'Add to favorites' }}
+  </button>
+</div>

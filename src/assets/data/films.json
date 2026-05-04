@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "genre": "Drama",
+    "rating": 9.3,
+    "duration": 142,
+    "description": "Two imprisoned men bond over years, finding solace and eventual redemption through acts of common decency.",
+    "posterUrl": "https://image.tmdb.org/t/p/w300/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg",
+    "isFavorite": false
+  },
+  {
+    "id": 2,
+    "title": "The Godfather",
+    "year": 1972,
+    "genre": "Crime",
+    "rating": 9.2,
+    "duration": 175,
+    "description": "The aging patriarch of a crime dynasty transfers control to his reluctant son.",
+    "posterUrl": "https://image.tmdb.org/t/p/w300/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+    "isFavorite": false
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genre": "Action",
+    "rating": 9.0,
+    "duration": 152,
+    "description": "Batman faces the Joker, who plunges Gotham into chaos. With Gordon and Dent, he tries to stop the criminal mastermind.",
+    "posterUrl": "https://image.tmdb.org/t/p/w300/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "isFavorite": false
+  },
+  {
+    "id": 4,
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "genre": "Crime",
+    "rating": 8.9,
+    "duration": 154,
+    "description": "Interlocking stories of Los Angeles mobsters, a boxer, two hitmen, a gangster's wife, and a pair of diner robbers.",
+    "posterUrl": "https://image.tmdb.org/t/p/w300/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg",
+    "isFavorite": false
+  },
+  {
+    "id": 5,
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": "Sci-Fi",
+    "rating": 8.7,
+    "duration": 169,
+    "description": "Explorers travel through a wormhole in space to ensure humanity's survival as Earth becomes uninhabitable.",
+    "posterUrl": "https://image.tmdb.org/t/p/w300/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    "isFavorite": false
+  },
+  {
+    "id": 6,
+    "title": "Forrest Gump",
+    "year": 1994,
+    "genre": "Drama",
+    "rating": 8.8,
+    "duration": 142,
+    "description": "An Alabama man with a kind heart lives through decades of American history and the people he loves.",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/67/Forrest_Gump_poster.jpg",
+    "isFavorite": false
+  },
+  {
+    "id": 7,
+    "title": "Fight Club",
+    "year": 1999,
+    "genre": "Thriller",
+    "rating": 8.8,
+    "duration": 139,
+    "description": "An insomniac office worker and a soap salesman start an underground fight club that grows into something darker.",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/fc/Fight_Club_poster.jpg",
+    "isFavorite": false
+  },
+  {
+    "id": 8,
+    "title": "Schindler's List",
+    "year": 1993,
+    "genre": "Drama",
+    "rating": 9.0,
+    "duration": 195,
+    "description": "Oskar Schindler saves more than a thousand Jewish refugees during the Holocaust by employing them in his factories.",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/38/Schindler%27s_List_movie.jpg",
+    "isFavorite": false
+  },
+  {
+    "id": 9,
+    "title": "The Departed",
+    "year": 2006,
+    "genre": "Crime",
+    "rating": 8.5,
+    "duration": 151,
+    "description": "An undercover cop and a mole in the police try to identify each other while infiltrating an Irish gang in Boston.",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/5/50/Departed234.jpg",
+    "isFavorite": false
+  },
+  {
+    "id": 10,
+    "title": "The Matrix",
+    "year": 1999,
+    "genre": "Sci-Fi",
+    "rating": 8.7,
+    "duration": 136,
+    "description": "A hacker learns reality is a simulation and joins a rebellion against the machines that control humanity.",
+    "posterUrl": "https://image.tmdb.org/t/p/w300/aOIuZAjPaRIE6CMzbazvcHuHXDc.jpg",
+    "isFavorite": false
+  }
+]
